@@ -16,4 +16,3 @@ class Solution(object):
                     check(left.right, right.left))
 
         return check(root.left, root.right) if root else True
-        
