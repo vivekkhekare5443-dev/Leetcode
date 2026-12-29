@@ -5,9 +5,10 @@ class Solution(object):
         clean = ""
 
         for ch in s:
-            if ch.isalnum():
+            if ch.isdigit():
                 clean += ch
-
+            elif ch.isalpha():
+                clean+=ch
         rev = clean[::-1]
 
         if rev == clean:
